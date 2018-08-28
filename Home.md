@@ -8,3 +8,6 @@ Primeiro deve-se fazer a instalação do Editor Frameweb modificado:
 Depois a partir do arquivo .frameweb gerado no passo anterior, deve-se gerar o código para configuração da segurança do sistema através do Gerador de código Frameweb:
 [Link para criação dos modelos](https://github.com/Rodolfocostapr/Experimento-Frameweb-Sec/wiki/Cria%C3%A7%C3%A3o-dos-Modelos)
 
+Passos paga geração do código:
+[Geração do código de segurança](https://github.com/Rodolfocostapr/Experimento-Frameweb-Sec/wiki/Cria%C3%A7%C3%A3o-dos-Modelos)
+
