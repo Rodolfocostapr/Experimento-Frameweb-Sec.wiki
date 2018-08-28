@@ -20,4 +20,4 @@ Segue o passo a passo para instalação do editor frameweb modificado para supor
 
 8. Após a criação do arquivo .frameweb clique com o botão direito no Projeto e em "ViewPoints Selection" selecione o FrameWebViewpoint.
 
-9. Agora, ao expandirmos o .frameweb e clicarmos com botão direito verememos a opção "New Representation", ao selecionarmos a mesma o editor será aberto e pronto para uso.
+9. Agora, ao expandirmos o .frameweb e clicarmos com botão direito verememos a opção "New Representation", ao selecionarmos a mesma o editor será aberto e estará pronto para uso.
