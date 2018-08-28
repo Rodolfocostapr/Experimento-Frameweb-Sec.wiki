@@ -3,7 +3,6 @@ Experimento: "Securing FrameWeb: Adição de Suporte a Role-based Access Control
 Segue um passo a passo para criação de uma configuração minima de RBAC dentro do editor FrameWeb.
 
 Entity Model:
-
 1. Copia o arquivo FrameWeb-Editor-Auth\3. Linguagens de Programação\JAVA.frameweb para dentro do projeto e dar f5.
 
 2. Criar o Modelo de Entidades e dar dois cliques nele.
@@ -17,7 +16,6 @@ Entity Model:
 6. Criar as relações N x N entre User x Roles e Roles x Permission.
 
 Aplication Model:
-
 1. Criar uma Interface.
 
 2. Criar uma classe AuthServiceClass.
@@ -27,3 +25,20 @@ Aplication Model:
 4. Adicionar um authServiceMethod.
 
 5. Ao selecionar e digitar pode-se definir o nome da permissão a ser associada ao método, para alterar o nome da classe deve-se usar a janela de propriedades do editor.
+
+Navigation Model:
+1. Criar um pacote View.
+
+2. Criar a página de Login.
+
+3. Criar um auth form e usar conectar com a página de login através de um navigation composition.
+
+4. Apagar os atributos do auth form (devido a implementação JAAS).
+
+5. Criar o pacote controller e um controlador.
+
+6. Adicionar um AuthProcessingMethod.
+
+7. Definir o AuthProcessingMethod do passo anterior como action do login form, através de uma front controller dependency.
+
+8. Definir as paginas de erro e de sucesso através das depedências authsuccessurl e authfailureurl.
