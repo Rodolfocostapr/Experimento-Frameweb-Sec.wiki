@@ -15,3 +15,15 @@ Entity Model:
 5. Adicionar os Tipos de cada atributo, String deve ser usado para os atributos nome.
 
 6. Criar as relações N x N entre User x Roles e Roles x Permission.
+
+Aplication Model:
+
+1. Criar uma Interface.
+
+2. Criar uma classe AuthServiceClass.
+
+3. Ao selecionar e digitar pode-se definir o nome da permissão a ser associada a classe, para alterar o nome da classe deve-se usar a janela de propriedades do editor.
+
+4. Adicionar um authServiceMethod.
+
+5. Ao selecionar e digitar pode-se definir o nome da permissão a ser associada ao método, para alterar o nome da classe deve-se usar a janela de propriedades do editor.
